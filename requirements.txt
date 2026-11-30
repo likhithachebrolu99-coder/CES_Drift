@@ -1,0 +1,11 @@
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+jupyter
+jinja2
+nannyml>=0.13
+statsmodels
+streamlit>=1.40
+plotly>=5.20
